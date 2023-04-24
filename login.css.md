@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Anuphan:wght@100&display=swap');
+import url('https://fonts.googleapis.com/css2?family=Anuphan:wght@100&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@300&family=Quicksand:wght@300&display=swap');
 
@@ -19,6 +19,8 @@
     opacity: 0.9;
     position: absolute;
     border-radius: 10px;
+    -webkit-filter: drop-shadow(20px 10px 5px rgba(0,0,0,.5));
+    filter: drop-shadow(20px 15px 5px rgba(0,0,0,.5));
 }
 
 .transparente2 {
@@ -29,6 +31,8 @@
     width: 30%;
     position: absolute;
     border-radius: 14px 0px 0px 15px;
+    -webkit-filter: drop-shadow(20px 10px 5px rgba(0,0,0,.5));
+    filter: drop-shadow(20px 15px 5px rgba(0,0,0,.5));
 }
 
 .fundo {    
@@ -69,12 +73,12 @@
 }
 
 .seta-return {
-    top: -10%;
-    left: -40%;
-    height: 110%;
-    width: 150%;
+    top: 8%;
+    left: -20%;
+    height: 80%;
+    width: 110%;
     position: absolute;
-    z-index: 9000;
+    z-index: 90000;
 }
 
 .titulo-login {
@@ -212,3 +216,4 @@
     -webkit-filter: drop-shadow(20px 10px 5px rgba(0,0,0,.5));
     filter: drop-shadow(20px 15px 5px rgba(0,0,0,.5));
 }
+
