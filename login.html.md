@@ -24,7 +24,7 @@
                 <h2 class="entrar-text">Entrar</h2> </div>
         </div>
         <div class="transparente2"> 
-            <h1 class="titulo-welcome"> Bem-vinde de volta, </h1>
+            <h1 class="titulo-welcome"> Bem-vindo de volta, </h1>
             <p class="corpo-welcome"> Faça login para acessar a página </p>
         </div>
 
